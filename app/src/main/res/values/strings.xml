@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">墨记</string>
+    <string name="widget_description">快速记录、继续编辑与最近文档</string>
+</resources>

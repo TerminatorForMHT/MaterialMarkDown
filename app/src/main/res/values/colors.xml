@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#FFFBFE</color>
+    <!-- M3 baseline primary，作为启动图标背景基调 -->
+    <color name="ic_launcher_background">#6750A4</color>
+</resources>
